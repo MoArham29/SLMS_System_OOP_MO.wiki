@@ -6,8 +6,4 @@
 ### 4. Test Strategy
 ### 5. User Testing
 
-***
 
-# Requirements 
-
-***
