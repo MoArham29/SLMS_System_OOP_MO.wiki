@@ -1,4 +1,4 @@
-# SLMS Table of Contents
+# Table of Contents
 
 ## Documentation
 
